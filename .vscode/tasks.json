@@ -1,0 +1,30 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "build football manager",
+      "type": "shell",
+      "command": "g++",
+      "args": [
+        "-std=c++17",
+        "-Wall",
+        "-Wextra",
+        "-g",
+        "src/app/main.cpp",
+        "src/app/FootballApp.cpp",
+        "src/managers/FieldManager.cpp",
+        "src/managers/BookingManager.cpp",
+        "src/reports/Statistics.cpp",
+        "src/utils/MenuUtils.cpp",
+        "-o",
+        "football_manager.exe"
+      ],
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      },
+      "problemMatcher": "$gcc",
+      "detail": "Compile C++ console project with g++"
+    }
+  ]
+}
